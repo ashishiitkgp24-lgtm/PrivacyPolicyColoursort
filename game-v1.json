@@ -9,7 +9,7 @@
   "firstInterstitialLevel": 8,
   "interstitialMinGapSec": 120,
   "events": true,
-  "newSales": false,
+  "newSales": true,
   "missionReward": 25,
   "message": "",
   "prices": {"hint": 30, "time": 50, "skip": 150, "extraTube": 100, "reveal": 75, "undos": 50, "skin": 300}
