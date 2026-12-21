@@ -1,0 +1,43 @@
+@font-face{font-family:Fredoka;src:url(../assets/fredoka-variable.ttf);font-weight:300 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(../assets/nunito-variable.ttf);font-weight:200 1000;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;color:#fffbf2;background:#1d1149;font:650 18px/1.5 Nunito,system-ui,sans-serif}
+header,footer,.hero,#trailer{max-width:1220px;margin:auto;padding:24px 5vw;display:flex;align-items:center;gap:32px}
+header{justify-content:space-between}
+a{color:inherit;text-underline-offset:5px;font-weight:850}
+.brand{display:flex;gap:12px;align-items:center;font:600 clamp(20px,2.5vw,28px) Fredoka,sans-serif;text-decoration:none}
+.brand img{border-radius:14px}
+.hero{min-height:75vh;justify-content:space-between;padding-block:48px 90px}
+main{background:radial-gradient(ellipse at 64% 20%,#53329a 0%,transparent 47%),linear-gradient(#1d1149,#322268 52%,#1d1149)}
+.download:not([hidden]){display:inline-block;background:#ffe16a;color:#281752;border-radius:18px;padding:13px 24px;margin-top:18px;text-decoration:none;box-shadow:0 5px #d98425}
+.download:hover{background:#fff09e}
+.intro{flex:1;max-width:465px}
+h1,h2,h3{margin:0;font:650 clamp(64px,7.5vw,106px)/.93 Fredoka,sans-serif;letter-spacing:-.036em}
+h1{filter:drop-shadow(0 6px #140933)}
+em,h3{color:#ffe16a;font-style:normal}
+.intro p{font-size:clamp(19px,2vw,24px);margin:30px 0}
+.friend{display:flex;align-items:center;gap:10px;color:#9affea;font-weight:850}
+.table{flex:1.2;max-width:545px;border:3px solid #9f87e7;background:linear-gradient(#180c46c9,#1409319e),url('../assets/ocean.webp') center/cover;border-radius:38px;box-shadow:0 12px #120834,0 24px 50px #13092e96;padding:24px}
+.line,.tools{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.line{color:#ffeaa2;font-weight:900}.line strong{font:600 23px Fredoka,sans-serif;color:white}
+.glass{position:relative;height:clamp(330px,41vh,430px);width:100%}
+canvas,#taps{position:absolute;width:100%;height:100%;inset:0}
+#taps button{position:absolute;background:none;border:0;padding:0;box-shadow:none;border-radius:22px}
+button{border:1px solid #caaaff;color:white;cursor:pointer;font:850 17px Nunito,sans-serif;padding:11px 5px;min-height:46px;flex:1;border-radius:17px;background:#563b93;box-shadow:0 4px #1e1243}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;border-radius:8px;outline-offset:3px}
+#message{font-size:16px;text-align:center;min-height:2.8em;margin:0 auto 6px;display:grid;place-content:center}
+#hint,#next{color:#292048;background:#ffe16a;border-color:#fff981}
+#trailer{padding-block:80px;justify-content:center;gap:9%;border-top:1px solid #a68cfe66}
+video{width:min(36%,320px);height:auto;aspect-ratio:9/16;border-radius:28px;box-shadow:0 16px 50px #0b042b99}
+#trailer div{max-width:490px}h2{font-size:clamp(40px,4.2vw,61px);line-height:1.03}h3{font-size:26px;margin-top:32px}
+.note,footer{color:#cdc3eb;font-size:15px}
+footer{flex-wrap:wrap;border-top:1px solid #ffffff25}footer span{margin-right:auto}
+@media(max-width:770px){
+header{gap:8px;font-size:14px;padding-block:14px}.brand{font-size:18px;gap:6px}.brand img{width:33px;height:33px}
+.hero,#trailer{flex-direction:column;gap:19px;min-height:0;padding:22px 4vw 48px}
+.intro{text-align:center;max-width:520px}.intro p{font-size:16px;margin:15px auto 0;max-width:380px}
+.friend,h1 br{display:none}h1{font-size:clamp(34px,10vw,58px);line-height:1.08}h1 br+em{margin-left:.16em}
+.table{width:100%;padding:16px;border-radius:26px;flex:auto}.line strong{font-size:19px}.line{font-size:16px}
+.glass{height:clamp(280px,40vh,380px)}#trailer{padding-top:50px}video{width:min(76%,300px)}
+#trailer div{padding:12px}footer{gap:14px}footer span{flex-basis:100%}}
